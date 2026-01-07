@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Italian Pac-Man Learner</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-container">
+        <header>
+            <h1>🇮🇹 Italian Pac-Learner</h1>
+            <p>Eat the correct translation to score!</p>
+        </header>
+
+        <div class="game-hud">
+            <div class="word-challenge">
+                <span>Translate:</span>
+                <h2 id="current-word">LOADING...</h2>
+            </div>
+            <div class="stats">
+                <div class="score-box">Score: <span id="score">0</span></div>
+                <div class="lives-box">Lives: <span id="lives">3</span></div>
+                <button id="pause-btn" class="icon-btn">⏸️</button>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="448" height="464"></canvas>
+            <div id="game-overlay" class="overlay hidden">
+                <div class="message">
+                    <h2 id="overlay-title">Game Over</h2>
+                    <p id="overlay-subtitle">Score: 0</p>
+                    <button id="start-btn">Start Game</button>
+                </div>
+            </div>
+            <div id="pause-overlay" class="overlay hidden">
+                <div class="message">
+                    <h2>PAUSED</h2>
+                    <button onclick="togglePause()">Resume</button>
+                    <button onclick="window.location.href='index.html'" style="margin-top: 10px; background-color: #666;">Back to Menu</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls-info">
+            <p>Use <strong>Arrow Keys</strong> or <strong>WASD</strong> to move.</p>
+            <p>Press <strong>P</strong> to Pause.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
